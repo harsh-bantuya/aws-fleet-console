@@ -1,0 +1,10 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+boto3==1.43.104  # bumped from 1.35.0 — the `invoicing` service (GetInvoicePDF) didn't exist until late 2025
+SQLAlchemy==2.0.35
+cryptography==43.0.1
+python-dotenv==1.0.1
+pydantic==2.9.2
+python-jose[cryptography]==3.3.0
+openpyxl==3.1.5
+anthropic==2.1.0  # cost agent (services/cost_agent.py); 2.x needs Python >= 3.10
